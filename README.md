@@ -130,7 +130,7 @@ tests/              # tests con vectores oficiales
 
 ## 👤 Autor
 
-Creado por **[Félix Loureiro Etcheverría](https://www.felixle.com/)** · [direccionesbitcoin.com](https://direccionesbitcoin.com)
+Creado por danakotech · [direccionesbitcoin.com](https://direccionesbitcoin.com)
 
 Todos los derechos reservados. Este software se ofrece tal cual, sin garantía de ningún tipo; eres el único responsable de custodiar tus claves.
 
